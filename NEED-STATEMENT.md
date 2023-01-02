@@ -1,3 +1,8 @@
+#2.PROBLEM DEFINATION
+## *NEED STATEMENT* ##
+
+#QUESTION AND ANSWERS 
+
 |Sl.no|Questions|Objective|Constraint|Function|
 |----|---------|---------|----------|--------|
 |1.|How many paper cups should the machine crush at a time?||2 to 3||
